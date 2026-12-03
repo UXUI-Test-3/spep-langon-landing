@@ -1,4 +1,4 @@
-<svg width="1178" height="1080" viewBox="0 0 1178 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1676" height="1741" viewBox="0 0 1676 1741" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 261)">
 <mask id="mask0_371_20342" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="45" y="-172" width="1586" height="1028">
 <path d="M45.2949 -171.718H1630.62V855.026H45.2949V-171.718Z" fill="white"/>
 </mask>
@@ -30,6 +30,7 @@
 </mask>
 <g mask="url(#mask5_371_20342)">
 <path d="M-253.635 828.24L439.379 2020.16L1875.23 1207.69L1173.16 11.3091L-253.635 828.24Z" fill="url(#paint2_linear_371_20342)"/>
+</g>
 </g>
 </g>
 <defs>

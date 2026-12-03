@@ -189,7 +189,7 @@ ul, ol { list-style: none; }
 
 /* ---------- S5 Features (S34 섹션 안에서 이어짐) ---------- */
 .s5__glow { left: 742px; top: 453px; width: 1224px; height: 391px; z-index: 0; }
-.s5__symbol { position: absolute; left: 742px; top: 0; width: 1178px; height: 1080px; z-index: 0; pointer-events: none; transform-origin: 70% 50%; will-change: transform, opacity; }
+.s5__symbol { position: absolute; left: 742px; top: -261px; width: 1676px; height: 1741px; z-index: 0; pointer-events: none; transform-origin: 30% 45%; will-change: transform, opacity; }
 .s5__content { position: absolute; z-index: 1; left: 300px; top: calc(50% + 0.5px); transform: translateY(-50%); width: 634px; display: flex; flex-direction: column; gap: 80px; }
 .s5__head { display: flex; flex-direction: column; gap: 24px; }
 .s5__head .h64 { color: var(--ink); }
