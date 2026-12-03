@@ -283,6 +283,7 @@
 
       // ④ S5 왼쪽 요소 + 폰 위 네모 등장
       .fromTo('.s5__glow', { autoAlpha: 0 }, { autoAlpha: 1, duration: 540 }, 2160)
+      .fromTo('.s5__symbol', { autoAlpha: 0, scale: 0.92, xPercent: 6 }, { autoAlpha: 1, scale: 1, xPercent: 0, duration: 648, ease: 'power3.out' }, 2106)
       .fromTo('.s5__head .ln > span', { yPercent: 110 }, { yPercent: 0, duration: 324, stagger: 54, ease: 'power3.out' }, 2268)
       .fromTo('.s5__lead', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 324, ease: 'power2.out' }, 2376)
       .fromTo('#feat', { autoAlpha: 0 }, { autoAlpha: 1, duration: 324 }, 2430)
@@ -339,7 +340,7 @@
     gsap.set('#s34 .s4__phone', { autoAlpha: isS4 ? 1 : 0 });
     gsap.set('#s34Enter', { autoAlpha: stage === 2 ? 0 : 1 });
     gsap.set('#s34 .s4__label', { autoAlpha: stage === 1 ? 1 : 0 });
-    gsap.set('.s5__glow, #s5Content, #s34 .s5__label, .s5__float', { autoAlpha: stage === 2 ? 1 : 0 });
+    gsap.set('.s5__glow, .s5__symbol, #s5Content, #s34 .s5__label, .s5__float', { autoAlpha: stage === 2 ? 1 : 0 });
   }
 
   // S6 → S7 한 화면 전환 (고정 + scrub) — 단위: 스크롤 px (섹션 3240 - 프레임 1080 = 2160)
